@@ -91,7 +91,7 @@ Geleerde lessen:
 - Doorontwikkeling is moeilijk
 
 
-## Weekly nerd 5: Vitally Friedman
+## Weekly nerd 5: Vitaly Friedman
 - Smash magazine 
 - Twee colleges
 - Yellowlab.tools
