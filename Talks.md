@@ -37,3 +37,22 @@ The declaration met de hoogste specificity wins.
 
 Order of appearance 
 The last one in declaration order wins
+
+
+## Talk: Nils Binder
+- css wizard
+- 9elements
+- Blog
+
+David Carson magazine designs ‘Raygun’
+
+Final CodePen: https://codepen.io/enbee81/pen/dypOZqP?editors=1100
+
+My Personal Website (forgot to show this): https://ichimnetz.com/
+
+9elements website: https://9elements.com/
+
+Nils his blogposts: https://9elements.com/blog/author/nils/
+
+Border-radius tool: https://9elements.github.io/fancy-border-radius/
+
