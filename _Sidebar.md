@@ -1,7 +1,7 @@
 [Home](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki)
 
 
-### [Weekly nerds 🤓(https://emojipedia.org/nerd-face/)](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D)
+### [Weekly nerds 🤓](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D)
 - [#1: Cyd Stumpel](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D#weekly-nerd-1-cyd-stumpel)
 - [#1: Álvaro Montoro](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D#weekly-nerd-2-%C3%81lvaro-montoro)
 - [#3: Fenna de Wilde](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D#weekly-nerd-3-fenna-de-wilde)
