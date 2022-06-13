@@ -2,7 +2,7 @@
 
 ### [Weekly nerds 🤓](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D)
 - [#1: Cyd Stumpel](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D#1-cyd-stumpel)
-- [#1: Álvaro Montoro](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D#2-%C3%81lvaro-montoro)
+- [#2: Álvaro Montoro](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D#2-%C3%81lvaro-montoro)
 - [#3: Fenna de Wilde](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D#3-fenna-de-wilde)
 - [#4: Krijn Hoetmer](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D#4-krijn-hoetmer)
 - [#5: Vitaly Friedman](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D#5-vitaly-friedman)
