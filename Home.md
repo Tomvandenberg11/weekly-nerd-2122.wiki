@@ -1,5 +1,11 @@
 Welcome to the weekly-nerd-2122 wiki!
 
+NOG DOEN: 
+- VOORHOEDE
+- TYPESCRIPT
+- CSS COUNTER
+- WEEKLY NERDS
+
 ### [Weekly nerds 🤓](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D)
 - [#1: Cyd Stumpel](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D#1-cyd-stumpel)
 - [#2: Álvaro Montoro](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D#2-%C3%81lvaro-montoro)
