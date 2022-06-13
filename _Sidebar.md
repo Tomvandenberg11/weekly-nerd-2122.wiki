@@ -1,5 +1,4 @@
-[Home](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki)
-
+###[Home 🏠](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki)
 
 ### [Weekly nerds 🤓](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D)
 - [#1: Cyd Stumpel](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D#weekly-nerd-1-cyd-stumpel)
