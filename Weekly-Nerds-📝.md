@@ -1,4 +1,4 @@
-### Weekly nerd 1: Cyd Stumpel 
+## Weekly nerd 1: Cyd Stumpel 
 
 - Oud CMD student
 - Freelancer 
@@ -23,7 +23,7 @@ Designers ontwerpen meestal geen interacties
 Viewmaster website gemaakt. Van de tijdlijn van hun werk. Kleine designs aanpassingen. Websites met Three.js en Wordpress. Gebruik van de plug-in custom fields 
 
 
-### Weekly nerd 2: Álvaro Montoro
+## Weekly nerd 2: Álvaro Montoro
 - Used to be cartoonist for the local newspaper.
 - UI manager bij Visa
 - Werkend met react voor grote Amerikaanse banken
@@ -45,7 +45,7 @@ Handige CSS props:
 - Counter-reset
 
 
-### Weekly nerd 3: Fenna de Wilde 
+## Weekly nerd 3: Fenna de Wilde 
 - Oud CMD studente 
 - Front end developer
 - Bakken & bæk
@@ -61,7 +61,7 @@ Toegankelijkheid is heel belangrijk. Goed voorbeeld is website moooi.
 - Teksten toevoegen op buttons voor screen reader
 
 
-### Weekly nerd 4: Krijn Hoetmer
+## Weekly nerd 4: Krijn Hoetmer
 - Freelance web ontwikkelaar 20 jaar
 - 2 kinderen
 - HTML, CSS, JS
@@ -91,7 +91,7 @@ Geleerde lessen:
 - Doorontwikkeling is moeilijk
 
 
-### Weekly nerd 5: Vitally Friedman
+## Weekly nerd 5: Vitally Friedman
 - Smash magazine 
 - Twee colleges
 - Yellowlab.tools
@@ -105,7 +105,7 @@ Navigation
 - Dynamic filters
 
 
-### Weekly nerd 6: Chanel Mepschen
+## Weekly nerd 6: Chanel Mepschen
 - Frontend setup
 - Triple, Digital agency, Alkmaar, development  - tech operations - concept & creation
 
@@ -126,7 +126,7 @@ Applicatie live zetten
 - Omgevingen -> lokaal ~ remote ~ main ~ Dev ~ acc ~ prod
 
 
-### Weekly nerd 7: Léonie Watson
+## Weekly nerd 7: Léonie Watson
 - Geluid is belangrijk voor blinde mensen
 - Goede beleving: well structured, no effort for figuring it out: obvious objects, easy to find
 
