@@ -8,3 +8,4 @@
 
 
 ### Artikelen
+- [TypeScript](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/TypeScript)
