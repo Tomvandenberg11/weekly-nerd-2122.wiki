@@ -47,4 +47,5 @@ I think I'll use TypeScript in the future, because it helps me writing syntactic
 
 ### Sources
 - [Wikipedia](https://en.wikipedia.org/wiki/TypeScript)
--https://www.typescriptlang.org/
+- [TypeScript](https://www.typescriptlang.org/)
+- [W3Schools](https://www.w3schools.com/typescript/index.php)
