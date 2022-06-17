@@ -16,3 +16,6 @@ In de derde week mochten we op bezoek bij DEPT. DEPT bevindt zich in Amsterdam W
 We werden ontvangen door Menno. We kregen eerst een rondleiding door het kantoor. Daarna kregen we een presentatie over DEPT te zien en een korte uitleg hoe ze samenwerken met de andere locaties van het bedrijf. Hij liet ook een case zien voor de Haagsche Hogeschool. Hierbij liet hij de code zien en hoe bijvoorbeeld de back-end samen geïntegreerd wordt met het de front-end.
 
 ## De Voorhoede
+Als laatste weekly nerd mochten we op bezoek bij De Voorhoede. Met de bus was het bedrijf goed bereikbaar vanaf het Centraal Station. We werden ontvangen door Sjoerd Beentjes. 
+
+Als eerste kregen we een uitleg over het bedrijf. Vervolgens werd er een project van Elsevier laten zien. Ze hebben hiervoor een groot document gemaakt met daarin alle React componenten, zodat de productie van het project zo smooth mogelijk verloopt. Vervolgens kregen we een opdracht waarbij we een pagina mochten opdelen in atoms, modules en organismes. Dit wordt ook wel Atomic Design genoemd. De atoms zijn in dit geval bijvoorbeeld een label. Een modules is datzelfde label met een icoontje en een organisme is die module met een stuk tekst erboven. De opdracht legde goed uit hoe Atomic design in z'n werk gaat.
