@@ -1,7 +1,6 @@
 Welcome to the weekly-nerd-2122 wiki!
 
 # NOG DOEN: 
-- TYPESCRIPT
 - CSS COUNTER
 - SERVICE WORKERS
 
