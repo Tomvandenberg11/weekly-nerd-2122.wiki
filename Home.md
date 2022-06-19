@@ -1,7 +1,6 @@
 Welcome to the weekly-nerd-2122 wiki!
 
 # NOG DOEN: 
-- CSS COUNTER
 - SERVICE WORKERS
 
 ### [Weekly nerds 🤓](https://github.com/Tomvandenberg11/weekly-nerd-2122/wiki/Weekly-Nerds-%F0%9F%93%9D)
